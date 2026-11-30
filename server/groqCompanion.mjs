@@ -92,6 +92,7 @@ function sleep(ms) {
 
 export async function callGroqCompanion({ userInput, intention, language, history }, options = {}) {
   const apiKey = options.apiKey ?? getGroqApiKey();
+  console.log('[Groq Companion] API key configured check:', Boolean(apiKey), 'Model:', options.model ?? GROQ_MODEL);
   if (!apiKey) {
     return {
       ok: false,
@@ -103,6 +104,7 @@ export async function callGroqCompanion({ userInput, intention, language, histor
 
   // Safety check before AI processing
   if (checkCrisis(userInput)) {
+    console.log('[Groq Companion] Crisis signal detected, returning safety response');
     return getCrisisResponse(language === 'hi' ? 'hi' : 'en');
   }
 
@@ -144,6 +146,7 @@ export async function callGroqCompanion({ userInput, intention, language, histor
       });
 
       const text = completion?.choices?.[0]?.message?.content?.trim();
+      console.log('[Groq Companion] Groq request succeeded. Response length:', text?.length ?? 0);
       if (!text) {
         throw new Error('Empty response from Groq');
       }
@@ -157,6 +160,12 @@ export async function callGroqCompanion({ userInput, intention, language, histor
       };
     } catch (err) {
       lastClassified = classifyGroqError(err);
+      console.error('[Groq Companion] Groq request failed:', {
+        status: err?.status ?? err?.statusCode,
+        message: err?.message,
+        kind: lastClassified.kind,
+        classifiedMessage: lastClassified.message
+      });
       if (lastClassified.kind !== 'retryable' || attempt >= MAX_RETRIES) {
         break;
       }
@@ -169,6 +178,7 @@ export async function callGroqCompanion({ userInput, intention, language, histor
     }
   }
 
+  console.log('[Groq Companion] Returning error response after retries:', { ok: false, status: lastClassified?.status ?? 500, errorKind: lastClassified?.kind ?? 'unknown' });
   return {
     ok: false,
     status: lastClassified?.status ?? 500,
