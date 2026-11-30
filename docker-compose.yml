@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  mannmitra:
+    build: .
+    ports:
+      - "${PORT:-4173}:4173"
+    environment:
+      - PORT=4173
+      - GROQ_API_KEY=${GROQ_API_KEY}
+    restart: always

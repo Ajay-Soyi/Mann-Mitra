@@ -1,0 +1,170 @@
+[
+  {
+    "id": "comm_001",
+    "category": "empathetic_communication",
+    "topic": "active_listening",
+    "subtopic": "listening_before_advising",
+    "title": "Listening before advising",
+    "content": "Active listening involves fully focusing on the speaker, understanding their message, and acknowledging their feelings before offering any perspective or suggestions.",
+    "practical_guidance": [
+      "Acknowledge what the user shared explicitly.",
+      "Avoid immediately suggesting solutions or silver linings."
+    ],
+    "communication_guidance": [
+      "Use warm, non-judgmental language.",
+      "Validate feelings before asking any clarifying questions."
+    ],
+    "source_name": "WHO Psychological First Aid",
+    "source_url": "https://www.who.int/publications/i/item/9789241548205",
+    "publication_date": "2011-01-01",
+    "researched_at": "2026-11-29",
+    "evidence_type": "official_guidance",
+    "limitations": "Not a clinical treatment recommendation.",
+    "review_status": "reviewed",
+    "keywords": ["listen", "advice", "hear", "understand", "vent", "sunna"]
+  },
+  {
+    "id": "comm_002",
+    "category": "empathetic_communication",
+    "topic": "emotional_validation",
+    "subtopic": "validating_without_assuming",
+    "title": "Emotional validation",
+    "content": "Validating an individual's emotional experience communicates that their feelings make sense in the context of their situation, without requiring the listener to agree with every thought.",
+    "practical_guidance": [
+      "Reflect back the emotional weight of what was shared.",
+      "Avoid phrases like 'you shouldn't feel that way' or 'just be positive'."
+    ],
+    "communication_guidance": [
+      "Acknowledge the difficulty of the experience directly.",
+      "Keep responses grounded and sincere."
+    ],
+    "source_name": "World Health Organization Mental Health",
+    "source_url": "https://www.who.int/teams/mental-health-and-substance-use",
+    "publication_date": null,
+    "researched_at": "2026-11-29",
+    "evidence_type": "official_guidance",
+    "limitations": "Supportive communication principle only.",
+    "review_status": "reviewed",
+    "keywords": ["feel", "feeling", "valid", "heavy", "sad", "upset", "dard"]
+  },
+  {
+    "id": "stress_001",
+    "category": "stress",
+    "topic": "academic_pressure",
+    "subtopic": "exam_stress",
+    "title": "Navigating academic pressure and exam stress",
+    "content": "Academic and exam pressure can trigger intense feelings of inadequacy, burnout, and physical exhaustion among young adults. Acknowledging the high stakes and breaking down tasks into smaller parts helps reduce overwhelm.",
+    "practical_guidance": [
+      "Help the user separate their self-worth from exam outcomes.",
+      "Encourage manageable, short study intervals and rest."
+    ],
+    "communication_guidance": [
+      "Express empathy for the high stakes of academic environments in India.",
+      "Avoid dismissing grades or competitive pressure."
+    ],
+    "source_name": "National Institute of Mental Health (NIMH)",
+    "source_url": "https://www.nimh.nih.gov/health",
+    "publication_date": null,
+    "researched_at": "2026-11-29",
+    "evidence_type": "official_guidance",
+    "limitations": "Educational support guidance.",
+    "review_status": "reviewed",
+    "keywords": ["exam", "fail", "marks", "cgpa", "study", "college", "assignment", "padhai", "syllabus"]
+  },
+  {
+    "id": "stress_002",
+    "category": "stress",
+    "topic": "career_uncertainty",
+    "subtopic": "future_anxiety",
+    "title": "Coping with career uncertainty and placement pressure",
+    "content": "Uncertainty regarding jobs, placements, and future career trajectories is a major source of stress for young adults. Breaking down decisions into immediate manageable steps reduces generalized panic.",
+    "practical_guidance": [
+      "Remind the user they do not need to solve their entire future today.",
+      "Focus on one small realistic action for the present moment."
+    ],
+    "communication_guidance": [
+      "Validate the weight of societal and peer expectations around careers in India.",
+      "Keep advice modest and grounded."
+    ],
+    "source_name": "National Health Service (NHS)",
+    "source_url": "https://www.nhs.uk/mental-health/",
+    "publication_date": null,
+    "researched_at": "2026-11-29",
+    "evidence_type": "official_guidance",
+    "limitations": "Supportive wellbeing guidance.",
+    "review_status": "reviewed",
+    "keywords": ["career", "job", "interview", "placement", "internship", "future", "salary", "naukri"]
+  },
+  {
+    "id": "lonely_001",
+    "category": "loneliness",
+    "topic": "social_isolation",
+    "subtopic": "loneliness_and_connection",
+    "title": "Understanding loneliness and social disconnection",
+    "content": "Loneliness is a subjective feeling of lacking meaningful connection. It can occur even when surrounded by people. Acknowledging loneliness without shame helps individuals open up.",
+    "practical_guidance": [
+      "Provide a warm, non-judgmental space for expression.",
+      "Encourage gentle, low-pressure interactions when ready."
+    ],
+    "communication_guidance": [
+      "Normalize that feeling lonely is a deeply human experience.",
+      "Avoid toxic positivity or prescribing instant social fixes."
+    ],
+    "source_name": "World Health Organization Mental Health",
+    "source_url": "https://www.who.int/teams/mental-health-and-substance-use",
+    "publication_date": null,
+    "researched_at": "2026-11-29",
+    "evidence_type": "official_guidance",
+    "limitations": "Supportive wellbeing guidance.",
+    "review_status": "reviewed",
+    "keywords": ["lonely", "alone", "isolated", "no friends", "disconnected", "akela", "akeli"]
+  },
+  {
+    "id": "reg_001",
+    "category": "emotional_regulation",
+    "topic": "grounding",
+    "subtopic": "breathing_and_pause",
+    "title": "Taking a pause and grounding during emotional escalation",
+    "content": "When emotions escalate, physical grounding and slow breathing help calm the nervous system, allowing the individual to regain a sense of control.",
+    "practical_guidance": [
+      "Suggest a simple, unforced breath or noticing immediate surroundings.",
+      "Do not give clinical breathing drills as rigid commands."
+    ],
+    "communication_guidance": [
+      "Use gentle, reassuring language.",
+      "Invite rather than order the user to breathe or pause."
+    ],
+    "source_name": "WHO Psychological First Aid",
+    "source_url": "https://www.who.int/publications/i/item/9789241548205",
+    "publication_date": "2011-01-01",
+    "researched_at": "2026-11-29",
+    "evidence_type": "official_guidance",
+    "limitations": "Basic self-soothing guidance.",
+    "review_status": "reviewed",
+    "keywords": ["overwhelmed", "panic", "anxious", "anxiety", "breath", "stress", "thak"]
+  },
+  {
+    "id": "india_001",
+    "category": "india_resources",
+    "topic": "crisis_support",
+    "subtopic": "tele_manas",
+    "title": "Tele-MANAS national mental health support",
+    "content": "Tele-MANAS is a comprehensive mental health helpline initiative by the Government of India providing 24/7 free and confidential support in multiple regional languages.",
+    "practical_guidance": [
+      "Provide Tele-MANAS contact details directly when acute crisis or distress is detected.",
+      "Include emergency number 112 for immediate danger."
+    ],
+    "communication_guidance": [
+      "Be calm, direct, and supportive without being alarmist.",
+      "Ensure helpline details are clearly readable."
+    ],
+    "source_name": "Government of India - Tele-MANAS",
+    "source_url": "https://telemanas.mohfw.gov.in/",
+    "publication_date": null,
+    "researched_at": "2026-11-29",
+    "evidence_type": "official_government_resource",
+    "limitations": "Official government helpline reference.",
+    "review_status": "reviewed",
+    "keywords": ["suicide", "crisis", "help", "emergency", "tele-manas", "14416"]
+  }
+]
